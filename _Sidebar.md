@@ -12,8 +12,8 @@
     * [Intelli](#intelli)
     
 4. [Component sets](#component-sets) 
-    * [Basic]
-      * [Button](Basic.Button)
+    * [Basic](Basic-Component-Set)
+      * [Button](Basic-Button)
       * [TextInput](#basic-textinput)
     * [Express](#express)
     * [Flat](#flat)
