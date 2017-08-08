@@ -12,7 +12,7 @@
     * [Intelli](#intelli)
     
 4. [Component sets](#component-sets) 
-    * [Basic](#basic)
+    * [Basic][Link Text](Basic.Button)
       * [Button](#basic-button)
       * [TextInput](#basic-textinput)
     * [Express](#express)
