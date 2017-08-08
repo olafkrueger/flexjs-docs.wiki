@@ -23,7 +23,7 @@
 
 
 
-*Component sets
+#Component sets
 ##[Basic](Basic-Component-Set)
       * [Button](Basic-Button)
       * [TextInput](#basic-textinput)
