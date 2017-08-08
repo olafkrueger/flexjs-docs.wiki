@@ -1,4 +1,4 @@
-**[Table of Contents](http://tableofcontent.eu)**
+ **[Table of Contents](http://tableofcontent.eu)**
 1. [Introduction](#introduction)
 
 2. [How it works](#how-it-works)
@@ -23,8 +23,8 @@
 
 
 
-#Component sets
-##[Basic](Basic-Component-Set)
+# Component sets
+##  Basic component set
       * [Button](Basic-Button)
       * [TextInput](#basic-textinput)
     * [Express](#express)
