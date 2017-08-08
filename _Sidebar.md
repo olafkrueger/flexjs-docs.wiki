@@ -25,8 +25,9 @@
 
 # Component sets
 ##  Basic component set
-      * [Button](Basic-Button)
-      * [TextInput](#basic-textinput)
-    * [Express](#express)
-    * [Flat](#flat)
-    * [Material Design Light (MDL)](#mdl)
+* [Button](Basic-Button)
+* [TextInput](#basic-textinput)
+
+## Express component set
+* [Flat](#flat)
+* [Material Design Light (MDL)](#mdl)
