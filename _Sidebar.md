@@ -8,9 +8,6 @@
 # Getting started
 * [My first FlexJS project](My-first-FlexJS-project)
 
-# Migrate Flex to FlexJS
-* [Introduction](Introduction-migrating)
-
 # Supported IDEs
 * [VSCode](VSCode)
 * [Moonshine](Moonshine)
@@ -58,3 +55,6 @@
   * [Tables](MDL-Tables)
   * [Text Fields](MDL-Text-Fields)
   * [Tooltips](MDL-Tooltips)
+
+# Migrate Flex to FlexJS
+* [Introduction](Introduction-migrating)
