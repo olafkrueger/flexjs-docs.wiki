@@ -39,7 +39,7 @@
   * [RadioButton](Flat-RadioButton)
 
 * [MDL component set  
-(Material Design Light)](MDL-component-set)
+(Material Design Lite)](MDL-component-set)
   * [Badges](MDL-Badges)
   * [Buttons](MDL-Buttons)
   * [Cards](MDL-Cards)
