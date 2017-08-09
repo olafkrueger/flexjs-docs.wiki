@@ -12,6 +12,11 @@ Anybody is welcome to join the community to shape the future of FlexJS.
 
 ...
 
+The Flex community is a vibrant community that is spread all over the world.
+There's always somebody who is happy to help!
+
+...
+
 Flex  
 combination of typed AS3 with smart mxml  
 readable..
