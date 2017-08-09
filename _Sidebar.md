@@ -23,6 +23,10 @@
 # Component sets
 * [Introduction](Component-Sets-Introduction)
 
+* [Container components](Container-components)
+  * [Container](Container-container)
+  * [Group](Container-group)
+
 * [Basic component set](Basic-component-set)
   * [Buttons](Basic-Buttons)
   * [Text Fields](Basic-Text-Fields)
