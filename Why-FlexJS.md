@@ -2,7 +2,7 @@ A question often asked is
 >There's Angular, React, Vue, ... does the world really need another JS framework?
 
 For those who never heard about FlexJS or the classic Flex framework:  
-It has a long history and a lot of other frameworks out there try to take over the concepts of Flex.
+It has a long history and a lot of other frameworks out there try to take over the brilliant concepts of Flex.
 
 ...
 
