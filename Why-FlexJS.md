@@ -12,7 +12,7 @@ Anybody is welcome to join the community to shape the future of FlexJS.
 
 ...
 
-The Flex community is a vibrant community that is spread all over the world.
+The Flex community is a vibrant community which is spread all over the world.
 There's always somebody who is happy to help!
 
 ...
