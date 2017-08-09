@@ -25,7 +25,8 @@
   * [Toggles](Flat-Toggles)
   * [DropDownList](Flat-DropDownList)
   * [RadioButton](Flat-RadioButton)
-* [MDL component set (Material Design Light)](#mdl)
+* [MDL component set  
+(Material Design Light)](#mdl)
   * [Badges](MDL-Badges)
   * [Buttons](MDL-Buttons)
   * [Cards](MDL-Cards)
