@@ -1,37 +1,36 @@
- **[Table of Contents](http://tableofcontent.eu)**
-1. [Introduction](Introduction)
+# About FlexJS
+* [Introduction](Introduction)
+* [Why FlexJS?](Why-FlexJS)
+* [How it works](#how-it-works)
+  * [The compiler](#the-compiler)
+  * [Strand and beads](#strand-and-beads)
 
-2. [Why FlexJS?](Why-FlexJS)
-
-2. [How it works](#how-it-works)
-    1. [The compiler](#the-compiler)
-    2. [Strand and beads](#strand-and-beads)
-
-3. [IDEs](#ides)
-    * [VSCode](#vscode)
-    * [Moonshine](#moonshine)
-    * [FlashBuilder](#flashbuilder)
-    * [Intelli](#intelli)
-
-5. [Troubleshooting](#troubleshooting)
-
-
+# Supported IDEs
+* [VSCode](#vscode)
+* [Moonshine](#moonshine)
+* [FlashBuilder](#flashbuilder)
+* [Intelli](#intelli)
 
 # Component sets
-
 * [Introduction](Component-Sets-Introduction)
 
 * [Basic component set](Basic-component-set)
+  * [Introduction](Basic-component-set-introduction)
   * [Buttons](Basic-Buttons)
   * [Text Fields](Basic-Text-Fields)
 
 * [Express component set](Express-component-set)
+  * [Introduction](Express-component-set-introduction)
+
 * [Flat component set](#Flat-Component-Set)
+  * [Introduction](Flat-component-set-introduction)
   * [Toggles](Flat-Toggles)
   * [DropDownList](Flat-DropDownList)
   * [RadioButton](Flat-RadioButton)
+
 * [MDL component set  
 (Material Design Light)](#mdl)
+  * [Introduction](MDL-component-set-introduction)
   * [Badges](MDL-Badges)
   * [Buttons](MDL-Buttons)
   * [Cards](MDL-Cards)
