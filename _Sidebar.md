@@ -15,22 +15,18 @@
 * [Introduction](Component-Sets-Introduction)
 
 * [Basic component set](Basic-component-set)
-  * [Introduction](Basic-component-set-introduction)
   * [Buttons](Basic-Buttons)
   * [Text Fields](Basic-Text-Fields)
 
 * [Express component set](Express-component-set)
-  * [Introduction](Express-component-set-introduction)
 
-* [Flat component set](#Flat-Component-Set)
-  * [Introduction](Flat-component-set-introduction)
+* [Flat component set](Flat-component-set)
   * [Toggles](Flat-Toggles)
   * [DropDownList](Flat-DropDownList)
   * [RadioButton](Flat-RadioButton)
 
 * [MDL component set  
-(Material Design Light)]
-  * [Introduction](MDL-component-set-introduction)
+(Material Design Light)](MDL-component-set)
   * [Badges](MDL-Badges)
   * [Buttons](MDL-Buttons)
   * [Cards](MDL-Cards)
