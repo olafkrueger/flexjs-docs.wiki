@@ -8,7 +8,7 @@
 # Getting started
 * [My first FlexJS project](My-first-FlexJS-project)
 
-# Migrating from Flex to FlexJS
+# Migrate Flex to FlexJS
 * [Introduction](Introduction-migrating)
 
 # Supported IDEs
