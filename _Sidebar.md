@@ -9,10 +9,10 @@
 * [My first FlexJS project](My-first-FlexJS-project)
 
 # Supported IDEs
-* [VSCode](VSCode)
+* [Visual Studio Code](Visual-Studio-Code)
 * [Moonshine](Moonshine)
-* [FlashBuilder](FlashBuilder)
-* [Intelli](Intelli)
+* [Flash Builder](Flash-Builder)
+* [IntelliJ IDEA](IntelliJ-IDEA)
 
 # Beads
 * [Introduction](Introduction-beads)
