@@ -57,4 +57,4 @@
   * [Tooltips](MDL-Tooltips)
 
 # Migrate Flex to FlexJS
-* [Introduction](Introduction-migrating)
+* [Some thoughts](Thoughts-on-migration)
