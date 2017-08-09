@@ -1,7 +1,7 @@
  **[Table of Contents](http://tableofcontent.eu)**
 1. [Introduction](Introduction)
 
-2. [Why another JS framework?](Why-another-JS-framework)
+2. [Why another JS framework?](Why-FlexJS)
 
 2. [How it works](#how-it-works)
     1. [The compiler](#the-compiler)
