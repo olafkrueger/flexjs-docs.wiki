@@ -23,7 +23,7 @@
 # Component sets
 * [Introduction](Component-Sets-Introduction)
 
-* [Common Container components](Common-Container-components)
+* [Common container components](Common-Container-components)
   * [Container](Container-container)
   * [Group](Container-group)
 
