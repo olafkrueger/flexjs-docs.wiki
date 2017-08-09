@@ -1,6 +1,8 @@
  **[Table of Contents](http://tableofcontent.eu)**
 1. [Introduction](Introduction)
 
+2. [Why another JS framework?](Why-another-JS-framework)
+
 2. [How it works](#how-it-works)
     1. [The compiler](#the-compiler)
     2. [Strand and beads](#strand-and-beads)
