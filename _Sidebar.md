@@ -14,6 +14,12 @@
 * [FlashBuilder](FlashBuilder)
 * [Intelli](Intelli)
 
+# Beads
+* [Introduction](Introduction-beads)
+
+* [Layout beads](Layout-beads)
+
+
 # Component sets
 * [Introduction](Component-Sets-Introduction)
 
