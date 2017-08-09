@@ -16,7 +16,7 @@
 
 # Beads
 * [Introduction](Introduction-beads)
-
+* [Interoperability of beads](Interoperability-beads)
 * [Layout beads](Layout-beads)
 
 
