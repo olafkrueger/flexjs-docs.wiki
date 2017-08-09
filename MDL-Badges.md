@@ -1,1 +1,1 @@
-# Small status descriptors for UI elements.
+# Small status descriptors for UI elements
