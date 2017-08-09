@@ -2,13 +2,13 @@ A question often asked is
 >There's Angular, React, Vue, ... does the world really need another JS framework?
 
 For those who never heard about FlexJS or the classic Flex framework:  
-It has a long history and some of its concepts have been taken over by other frameworks.
+It has a long history and a lot of other frameworks out there try to take over the concepts of Flex.
 
 ...
 
-FlexJS is built for the enterprise and here to stay!
-It is under the hood of Apache, open source and not influenced by the big players out there.
-Anybody is welcome to join the community to shape the future of FlexJS.
+FlexJS is built for the enterprise and here to stay!  
+It is under the hood of Apache, open source and not influenced by the big players out there.  
+Anybody is welcome to join the community to shape the future of FlexJS.  
 
 ...
 
