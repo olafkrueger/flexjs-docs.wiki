@@ -2,6 +2,6 @@ This repository is a private initiative with the goal to help folks getting star
 
 This is NOT part the Apache Flex project. So the descriptions here could be totally wrong.
 
-The repo is still at the beginning, it is WIP.
+The wiki is still at the beginning and currently nearly empty, it is WIP.
 
 Anybody is very welcome to help!!
