@@ -5,6 +5,9 @@
   * [The compiler](The-compiler)
   * [Strands and beads](Strands-and-beads)
 
+# Getting started
+* [My first FlexJS project](My-first-FlexJS-project)
+
 # Supported IDEs
 * [VSCode](VSCode)
 * [Moonshine](Moonshine)
