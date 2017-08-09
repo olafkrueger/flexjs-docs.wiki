@@ -1,15 +1,15 @@
 # About FlexJS
 * [Introduction](Introduction)
 * [Why FlexJS?](Why-FlexJS)
-* [How it works](#how-it-works)
-  * [The compiler](#the-compiler)
-  * [Strand and beads](#strand-and-beads)
+* [How it works](How-it-works)
+  * [The compiler](The-compiler)
+  * [Strands and beads](Strands-and-beads)
 
 # Supported IDEs
-* [VSCode](#vscode)
-* [Moonshine](#moonshine)
-* [FlashBuilder](#flashbuilder)
-* [Intelli](#intelli)
+* [VSCode](VSCode)
+* [Moonshine](Moonshine)
+* [FlashBuilder](FlashBuilder)
+* [Intelli](Intelli)
 
 # Component sets
 * [Introduction](Component-Sets-Introduction)
@@ -29,7 +29,7 @@
   * [RadioButton](Flat-RadioButton)
 
 * [MDL component set  
-(Material Design Light)](#mdl)
+(Material Design Light)]
   * [Introduction](MDL-component-set-introduction)
   * [Badges](MDL-Badges)
   * [Buttons](MDL-Buttons)
