@@ -7,11 +7,11 @@ Apache Flex FalconJX is a next-generation MXML and ActionScript cross-compiler. 
 
 Apache FlexJS consists of 3 parts: The compiler, the typedefs and the framework.
 
-#Compiler 
+# Compiler 
 [github mirror](https://github.com/apache/flex-falcon)
 
-#Typedefs
+# Typedefs
 [github mirror](https://github.com/apache/flex-typedefs)
 
-#The framework
+# Framework
 [github mirror](https://github.com/apache/flex-asjs)
