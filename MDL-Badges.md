@@ -1,6 +1,6 @@
 ### Small status descriptors for UI elements  
 
-Introduction at [https://getmdl.io/components/index.html#badges-section](https://getmdl.io/components/index.html#badges-section)
+Origin MDL introduction at [https://getmdl.io/components/index.html#badges-section](https://getmdl.io/components/index.html#badges-section)
 <br><br><br>
 A badge inside a link.
 
