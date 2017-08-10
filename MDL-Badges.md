@@ -7,10 +7,10 @@ In FlexJS the badge component is implemented as a bead which could be applied to
 
 Bead: `<mdl:Badge/>`  
 
-Properties:
-`dataBadge`  Assigns string value to badge
-`noBackground`  Applies open-circle effect to badge	
-`overlap Make` the badge overlap with its container
+Properties:  
+`dataBadge`  Assigns string value to badge  
+`noBackground`  Applies open-circle effect to badge  
+`overlap Make` the badge overlap with its container  
 
 
 
