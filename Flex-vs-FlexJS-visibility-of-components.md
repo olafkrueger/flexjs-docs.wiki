@@ -5,7 +5,7 @@ If you set the `visible` property of a component to `false` it is still included
     <s:Label text="Hello World" visible="false" includeInLayout="false"/>
 
 ### FlexJS   
-If you set the `visible` property of a component to `false` it is also excluded from the layout of the parent container and it takes no space.
+If you set the `visible` property of a component to `false` it is invisible and also excluded from the layout of the parent container and so it takes no space.
 
     <js:Label text="Hello World" visible="false"/>
 
