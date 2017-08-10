@@ -28,8 +28,7 @@ In FlexJS the badge component is implemented as a bead which could be applied to
         <td colspan="2">Applicable Compoents</td>
     </tr>
     <tr>
-        <td>Applicable Compoents</td>
-        <td>js:Div, js:A, js:Span</td>
+        <tdcolspan="2">js:Div, js:A, js:Span</td>
     </tr>
 </table>
 Bead:  
