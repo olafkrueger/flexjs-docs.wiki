@@ -62,3 +62,6 @@
 
 # Migrate Flex to FlexJS
 * [Some thoughts](Thoughts-on-migration)
+
+# Classic Flex vs FlexJS
+* [Visibility of components](Flex-vs-FlexJS-visibility of components)
