@@ -5,6 +5,7 @@ For those who never heard about FlexJS or the classic Flex framework:
 It has a long history and a lot of other frameworks out there try to take over the brilliant concepts of Flex.
 
 ...
+# Really open source and independent
 
 FlexJS is built for the enterprise and here to stay!  
 It is under the hood of Apache, open source and not influenced by the big players out there.
