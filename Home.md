@@ -13,5 +13,7 @@ You can start right now ;-)
 Just click on a link at the sidebar and create or edit some content. You could also edit the sidebar itself.
 
 The wiki uses Markdown as markup language.  
-If you're not familiar with it maybe this helps: [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+If you're not familiar with it maybe this helps:  
+[Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+[Markdown table generator](http://www.tablesgenerator.com/markdown_tables)
 
