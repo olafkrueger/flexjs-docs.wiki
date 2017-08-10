@@ -5,8 +5,13 @@ The cross-compiled code can also be used in Apache Cordova (Adobe PhoneGap) mobi
 
 Apache Flex FalconJX is a next-generation MXML and ActionScript cross-compiler.  It extends the next-generation SWF compiler known as Falcon.  Both are contained in the release package and are used by the FlexJS package to compile SWFs or cross-compile to HTML/JS/CSS.
 
-Apache FlexJS consists of 3 parts:
+Apache FlexJS consists of 3 parts: The compiler, the typedefs and the framework.
 
-* The compiler [github mirror](https://github.com/apache/flex-falcon)
-* The typedefs [github mirror](https://github.com/apache/flex-typedefs)
-* The framework [github mirror](https://github.com/apache/flex-asjs)
+#Compiler 
+[github mirror](https://github.com/apache/flex-falcon)
+
+#Typedefs
+[github mirror](https://github.com/apache/flex-typedefs)
+
+#The framework
+[github mirror](https://github.com/apache/flex-asjs)
