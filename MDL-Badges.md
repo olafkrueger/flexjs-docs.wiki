@@ -1,1 +1,18 @@
-# Small status descriptors for UI elements
+### Small status descriptors for UI elements  
+
+A badge inside a link.
+
+    <js:A text="This link contains a badge." href="http://flex.apache.org">
+        <js:beads>
+            <mdl:Badge dataBadge="1"/>
+        </js:beads>
+    </js:A>
+
+
+A badge inside a link with no badge background color.
+
+    <js:A text="This badge has no background color." href="http://flex.apache.org">
+        <js:beads>
+           <mdl:Badge dataBadge="5" noBackground="true"/>
+        </js:beads>
+    </js:A>
