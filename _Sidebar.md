@@ -10,6 +10,7 @@
 * [MXML](Getting-started-mxml)
 * [Data binding](Getting-started-data-binding)
 * [States](Getting-started-states)
+* [Remote services](Getting-started-remote-services)
 
 # Supported IDEs
 * [Visual Studio Code](Visual-Studio-Code)
