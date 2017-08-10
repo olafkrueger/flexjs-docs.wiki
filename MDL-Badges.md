@@ -5,7 +5,7 @@ The origin MDL documentation is available at [https://getmdl.io/components/index
 
 In FlexJS the badge component is implemented as a bead which could be applied to some basic components.
 
-<table>
+<table markdown="1">
     <tr>
         <td>Namespace</td>
         <td>mdl</td>
@@ -30,7 +30,7 @@ In FlexJS the badge component is implemented as a bead which could be applied to
     </tr>
     <tr>
         <td>Applicable Compoents</td>
-        <td>js:Div, js:A, js:Span</td>
+        <td>`js:Div`, js:A, js:Span</td>
     </tr>
 </table>
 Bead:  
