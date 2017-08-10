@@ -1,7 +1,15 @@
 ### Small status descriptors for UI elements  
 
-Origin MDL introduction at [https://getmdl.io/components/index.html#badges-section](https://getmdl.io/components/index.html#badges-section)
-<br><br><br>
+The origin MDL documentation is available at [https://getmdl.io/components/index.html#badges-section](https://getmdl.io/components/index.html#badges-section)
+<br><br>
+
+The badge component is implemented as a bead which could be applied to some basic components.
+
+Bead: `<mdl:Badge/>` 
+Can used with: `<js:Div/>`  `<js:A/>`  `<js:Span/>`
+
+#Snippets
+
 A badge inside a link.
 
     <js:A text="This link contains a badge." href="http://flex.apache.org">
