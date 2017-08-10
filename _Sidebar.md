@@ -60,7 +60,7 @@
   * [Text Fields](MDL-Text-Fields)
   * [Tooltips](MDL-Tooltips)
 
-# Migrate Flex to FlexJS
+# Migrate from Flex to FlexJS
 * [Some thoughts](Thoughts-on-migration)
 
 # Flex vs FlexJS
