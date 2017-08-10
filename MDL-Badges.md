@@ -5,10 +5,10 @@ The origin MDL documentation is available at [https://getmdl.io/components/index
 
 The badge component is implemented as a bead which could be applied to some basic components.
 
-Bead: `<mdl:Badge/>` 
+Bead: `<mdl:Badge/>`  
 Can used with: `<js:Div/>`  `<js:A/>`  `<js:Span/>`
 
-#Snippets
+# Snippets
 
 A badge inside a link.
 
