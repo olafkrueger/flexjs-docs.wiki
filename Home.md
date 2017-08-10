@@ -8,9 +8,9 @@ Anybody is very welcome to help!!
 
 # How to contribute
 This repo is not restricted to some collaborators which mean that you don't need explicit permissions to edit something.
-You can start right now ;-)
+You can start right now ;-)  
 Just click on a link at the sidebar and create or edit some content. You could also edit the sidebar itself.
 
-The wiki uses Markdown as markup language. If you're not familiar with it maybe this cheat sheet helps:
+The wiki uses Markdown as markup language. If you're not familiar with it maybe this cheat sheet helps:  
 [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
