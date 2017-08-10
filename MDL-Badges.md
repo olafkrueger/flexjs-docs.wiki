@@ -7,7 +7,7 @@ In FlexJS the badge component is implemented as a bead which could be applied to
 
 <table markdown="1">
     <tr>
-        <td>Namespace</td>
+        <th>Namespace</th>
         <td>mdl</td>
     </tr>
     <tr>
@@ -15,7 +15,7 @@ In FlexJS the badge component is implemented as a bead which could be applied to
         <td>Badge</td>
     </tr>
     <tr>
-        <td>Implemented as</td>
+        <th>Implemented as</th>
         <td>Bead</td>
     </tr>
     <tr>
