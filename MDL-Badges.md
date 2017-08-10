@@ -19,8 +19,7 @@ In FlexJS the badge component is implemented as a bead which could be applied to
         <td>Bead</td>
     </tr>
     <tr>
-        <td>Properties</td>
-        <td></td>
+        <td colspan="2">Properties</td>
     </tr>
     <tr><td>dataBadge</td><td>Assigns string value to badge</td></tr>
     <tr><td>noBackground</td><td>Applies open-circle effect to badge</td></tr>
