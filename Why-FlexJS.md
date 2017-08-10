@@ -7,13 +7,14 @@ It has a long history and a lot of other frameworks out there try to take over t
 ...
 
 FlexJS is built for the enterprise and here to stay!  
-It is under the hood of Apache, open source and not influenced by the big players out there.  
-Anybody is welcome to join the community to shape the future of FlexJS.  
+It is under the hood of Apache, open source and not influenced by the big players out there.
+Decisions are made openly and transparently.
+Anybody is welcome to join the team to shape the future of FlexJS.  
 
-...
-
+# Community over code
 The Flex community is a vibrant community which is spread all over the world.
 There's always somebody who is happy to help!
+
 
 ...
 
