@@ -1,4 +1,4 @@
-### Small status descriptors for UI elements  
+### A badge is a small status descriptors for UI elements  
 
 The origin MDL documentation is available at [https://getmdl.io/components/index.html#badges-section](https://getmdl.io/components/index.html#badges-section)
 <br><br>
