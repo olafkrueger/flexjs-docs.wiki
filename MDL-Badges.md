@@ -1,7 +1,7 @@
 ### Small status descriptors for UI elements  
 
-Introduction at [http://getmdl.io/](https://getmdl.io/components/index.html#badges-section)
-
+Introduction at [https://getmdl.io/components/index.html#badges-section](https://getmdl.io/components/index.html#badges-section)
+<br><br><br>
 A badge inside a link.
 
     <js:A text="This link contains a badge." href="http://flex.apache.org">
