@@ -6,7 +6,10 @@
   * [Strands and beads](Strands-and-beads)
 
 # Getting started
-* [My first FlexJS project](My-first-FlexJS-project)
+* [Hello World](Hello-world)
+* [MXML](Getting-started-mxml)
+* [Binding](Getting-started-binding)
+* [States](Getting-started-states)
 
 # Supported IDEs
 * [Visual Studio Code](Visual-Studio-Code)
