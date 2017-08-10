@@ -25,8 +25,11 @@ In FlexJS the badge component is implemented as a bead which could be applied to
     <tr><td>noBackground</td><td>Applies open-circle effect to badge</td></tr>
     <tr><td>overlap</td><td>Make the badge overlap with its container</td></tr>
     <tr>
+        <td colspan="2">Applicable Compoents</td>
+    </tr>
+    <tr>
         <td>Applicable Compoents</td>
-        <td>`js:Div`, js:A, js:Span</td>
+        <td>js:Div, js:A, js:Span</td>
     </tr>
 </table>
 Bead:  
