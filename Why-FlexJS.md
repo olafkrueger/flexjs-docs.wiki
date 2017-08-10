@@ -5,7 +5,7 @@ For those who never heard about FlexJS or the classic Flex framework:
 It has a long history and a lot of other frameworks out there try to take over the brilliant concepts of Flex.
 
 # Key concepts
-WIP 
+WIP   
 combination of typed AS3 with smart mxml  
 readable  
 self-explained  
