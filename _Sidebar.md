@@ -8,7 +8,7 @@
 # Getting started
 * [Hello World](Hello-world)
 * [MXML](Getting-started-mxml)
-* [Binding](Getting-started-binding)
+* [Data binding](Getting-started-data-binding)
 * [States](Getting-started-states)
 
 # Supported IDEs
