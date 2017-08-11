@@ -41,3 +41,5 @@ A badge inside a link with no badge background color.
            <mdl:Badge dataBadge="5" noBackground="true"/>
         </js:beads>
     </js:A>
+
+### Examples
