@@ -276,7 +276,32 @@ To add the CSS, it should be as simple as copying and paste the CSS into the sty
         }
     </fx:Style>
 
-To handle native HTML selectors like `<li>` it’s necessary to add the default namespace  
-`@namespace "http://www.w3.org/1999/xhtml";`
+To handle native HTML selectors like `<li>` it’s necessary to add the default namespace `@namespace "http://www.w3.org/1999/xhtml";`
 
 That allows the compiler to understand unmodified CSS.
+
+# Step 6: Using the Component
+Using the component is very straight-forward. We just follow the markup pattern in the original HTML using FlexJS markup syntax:
+
+    <palette:TabContainer>
+        <js:Ul className="tabs" id="tabList">
+            <js:Li className="active">
+                <js:TextNode text="{tabTitle1}"/>
+            </js:Li>
+            <js:Li>
+                <js:TextNode text="{tabTitle2}"/>
+            </js:Li>
+        </js:Ul>
+        <js:Ul className="tab__content" id="contentList">
+            <js:Li className="active">
+                <js:Div className="content__wrapper">
+                    <palette:TabContent1/>
+                </js:Div>
+            </js:Li>
+            <js:Li>
+                <js:Div className="content__wrapper">
+                    <palette:TabContent2/>
+                </js:Div>
+            </js:Li>
+        </js:Ul>
+    </palette:TabContainer>
