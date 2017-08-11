@@ -275,3 +275,8 @@ To add the CSS, it should be as simple as copying and paste the CSS into the sty
             border-radius: 5px;
         }
     </fx:Style>
+
+To handle native HTML selectors like `<li>` it’s necessary to add the default namespace  
+`@namespace "http://www.w3.org/1999/xhtml";`
+
+That allows the compiler to understand unmodified CSS.
