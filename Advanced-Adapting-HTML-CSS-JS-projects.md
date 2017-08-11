@@ -54,6 +54,7 @@ On the simplest level, adding a new MXML `<js:Group>` component looks like this:
     <?xml version="1.0" encoding="utf-8"?>
     <js:Group xmlns:fx="http://ns.adobe.com/mxml/2009"
      	    xmlns:js="library://ns.apache.org/flexjs/basic">
+
         <fx:Style>
         </fx:Style>
 
@@ -61,6 +62,7 @@ On the simplest level, adding a new MXML `<js:Group>` component looks like this:
             <![CDATA[
             ]]>
         </fx:Script>
+
     </js:Group>
 
 
@@ -125,8 +127,10 @@ Additionally, there’s no reason to call `$(document).ready()` in FlexJS. I use
     <js:Group xmlns:fx="http://ns.adobe.com/mxml/2009"
             xmlns:js="library://ns.apache.org/flexjs/basic"
             typeNames="TabContainer" initComplete="init()">
-    <fx:Style>
-    </fx:Style>
+
+        <fx:Style>
+        </fx:Style>
+
         <fx:Script>
             <![CDATA[
                 private function init():void{
@@ -170,5 +174,6 @@ Additionally, there’s no reason to call `$(document).ready()` in FlexJS. I use
             }
             ]]>
         </fx:Script>
+
     </js:Group>
 
