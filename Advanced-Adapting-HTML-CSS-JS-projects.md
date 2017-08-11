@@ -117,6 +117,6 @@ I stripped out the JavaScript code which is not component-specific and the remai
 
 To convert this to ActionScript code, we could try and rewrite this to use actual references to FlexJS components. Ultimately this would probably be more efficient and allow hooks into FlexJS functionality, but for my use case, I don’t really care that much about that. I just want to get the functionality of this code as quickly and easily as possible. I’m already using jquery elsewhere in my app, so there’s no extra code loading for doing so.
 
-FlexJS already has type definitions for jquery, so we can actually assign types to the jquery code and get code intelligence in an IDE (I am using VS Code).
+FlexJS already has type definitions for jquery, so we can actually assign types to the jquery code and get code intelligence in an IDE (I am using Visual Studio Code).
 
 Additionally, there’s no reason to call `$(document).ready()` in FlexJS. I use `initComplete` instead and my component becomes:
