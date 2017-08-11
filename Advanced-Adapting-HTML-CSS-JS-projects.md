@@ -2,12 +2,12 @@ The [origin version of this document](https://docs.google.com/document/d/1pW599x
 Thanks for contributing this awesome stuff!
 
 [Introduction](#introduction)  
-[Step 1: Understanding the Structure](#Step-1-Understanding-the-Structure)  
-[Step 2: Deciding what components we need](#Step-2-Deciding-what-components-we-need)  
-[Step 3: Creating the Wrapper Component](#Step-3-Creating-the-Wrapper-Component)  
-[Step 4: Adding Code](#Step-4-Adding-Code)  
-[Step 5: Adding CSS](#Step-5-Adding-CSS)  
-[Step 6: Using the Component](#Step-6-Using-the-Component)  
+[Step 1: Understanding the Structure](#step-1-understanding-the-structure)  
+[Step 2: Deciding what components we need](#step-2-deciding-what-components-we-need)  
+[Step 3: Creating the Wrapper Component](#step-3-creating-the-Wrapper-component)  
+[Step 4: Adding Code](#step-4-adding-code)  
+[Step 5: Adding CSS](#atep-5-adding-css)  
+[Step 6: Using the Component](#step-6-using-the-component)  
 [Conclusion](#conclusion)  
 
 # Introduction
