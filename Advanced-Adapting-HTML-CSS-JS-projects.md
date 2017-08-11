@@ -307,3 +307,8 @@ Using the component is very straight-forward. We just follow the markup pattern 
     </palette:TabContainer>
 
 The actual content is declared elsewhere. I added ids to the `<ul>` for the tabs and content to make it possible to set the correct `classNames` programmatically in addition to the automatic changes done by jquery.
+
+# Conclusion
+That’s it. I’ve now incorporated some random HTML, JS and CSS into my project.
+
+Of course, if I wanted to implement an actual cross-platform FlexJS component, it would be much more work (and ultimately more flexible), but I think this “hacking together” of random HTML found on the web is a pretty common need and I hope this tutorial is helpful.
