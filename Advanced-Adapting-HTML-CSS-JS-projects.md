@@ -1,6 +1,15 @@
 The [origin version of this document](https://docs.google.com/document/d/1pW599xo-Icys-xXEeNi6tbTcH-iMepbTR6WcviLy7i8/edit#heading=h.spr36tpnpjy1) was written by Gale Harbs.
 Thanks for contributing this awesome stuff!
 
+[Introduction](#Introduction)
+[Step 1: Understanding the Structure](#Step 1: Understanding the Structure)
+[Step 2: Deciding what components we need](#Step 2: Deciding what components we need)
+[Step 3: Creating the Wrapper Component](#Step 3: Creating the Wrapper Component)
+[Step 4: Adding Code](#Step 4: Adding Code)
+[Step 5: Adding CSS](#Step 5: Adding CSS)
+[Step 6: Using the Component](#Step 6: Using the Component)
+[Conclusion](#Conclusion)
+
 # Introduction
 
 I needed a tabbed interface for an app and FlexJS does not yet have a built-in component which does this. I searched for some nicely formatted tabbed UIs and I found one I liked. If you open the project, you will see there’s a specific hierarchy of HTML, CSS and JS that’s all needed for it to work correctly. I thought this would be a great opportunity to explain how to incorporate something like this into a project.
