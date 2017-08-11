@@ -28,7 +28,7 @@ In FlexJS the badge component is implemented as a bead which could be applied to
 
 ### Snippets
 
-A badge inside a link.
+A badge inside a link
 
     <js:A text="This link contains a badge." href="http://flex.apache.org">
         <js:beads>
@@ -36,7 +36,7 @@ A badge inside a link.
         </js:beads>
     </js:A>
 
-A badge inside a link with no badge background color.
+A badge inside a link with no badge background color
 
     <js:A text="This badge has no background color." href="http://flex.apache.org">
         <js:beads>
