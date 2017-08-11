@@ -57,7 +57,7 @@ The significant part of this is that we need the following pieces:
 * A `<li>` element for each of the content sections.
 
 # Step 2: Deciding what components we need
-Technically we do not need any custom elements to create this setup. We can use a `<js:Div>` component for the wrapper, and `<js:Ul>` and `<js:Li>` components for the rest. However, it is easier if we create at least one component to contain the ActionScript version of the JS code which does its thing. We can create the component either in ActionScript or MXML. The advantage of MXML is that we can declare both JS code and the CSS in the same file. If we would use an ActionScript version, the JavaScript (ActionScript) can be included, but the CSS must go elsewhere.
+Technically we do not need any custom elements to create this setup. We can use a `<js:Div>` component for the wrapper, and `<js:Ul>` and `<js:Li>` components for the rest. However, it is easier if we create at least one component to contain the ActionScript version of the JavaScript code which does its thing. We can create the component either in ActionScript or MXML. The advantage of MXML is that we can declare both ActionScript code and the CSS in the same file. If we would use an ActionScript version, the JavaScript (ActionScript) can be included, but the CSS must go elsewhere.
 
 The simplest component which can be used as a base for an MXML file is `<js:Group>`, so I am going to use that.
 
