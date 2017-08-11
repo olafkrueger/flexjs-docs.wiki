@@ -36,3 +36,10 @@ I stripped the content down to its core. This left me with the following HTML st
         </ul>
     </section>
 
+The significant part of this is that we need the following pieces:
+* A  “wrapper” around everything
+* A `<ul>` element for the tabs
+* A `<ul>` element for the content
+* A `<li>` element for each of the tabs
+* A `<ul>` element for each of the content sections.
+
