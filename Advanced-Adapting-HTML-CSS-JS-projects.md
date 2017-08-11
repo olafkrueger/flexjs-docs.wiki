@@ -41,5 +41,5 @@ The significant part of this is that we need the following pieces:
 * A `<ul>` element for the tabs
 * A `<ul>` element for the content
 * A `<li>` element for each of the tabs
-* A `<ul>` element for each of the content sections.
+* A `<li>` element for each of the content sections.
 
