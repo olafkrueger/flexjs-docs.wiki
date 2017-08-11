@@ -3,7 +3,7 @@ Thanks for contributing this awesome stuff!
 
 [CodePen live demo of the origin JavaScript project](http://codepen.io/Lewitje/pen/doJRBX)
 
-### Table of contents
+# Table of contents
 [Introduction](#introduction)  
 [Step 1: Understanding the Structure](#step-1-understanding-the-structure)  
 [Step 2: Deciding what components we need](#step-2-deciding-what-components-we-need)  
