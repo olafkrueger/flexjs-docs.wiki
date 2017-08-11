@@ -45,4 +45,4 @@ A badge inside a link with no badge background color.
     </js:A>
 
 ### Examples
-tbc
+To be continued...
