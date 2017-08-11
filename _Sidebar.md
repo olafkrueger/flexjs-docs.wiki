@@ -63,7 +63,7 @@
   * [Tooltips](MDL-Tooltips)
 
 # Migrate from Flex to FlexJS
-* [Some thoughts](Thoughts-on-migration)
+* [Introduction](Introduction-migration)
 
 # Flex vs FlexJS
 * [Visibility of components](Flex-vs-FlexJS-visibility-of-components)
