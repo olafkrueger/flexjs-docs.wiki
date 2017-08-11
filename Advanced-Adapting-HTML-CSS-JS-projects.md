@@ -47,3 +47,18 @@ The significant part of this is that we need the following pieces:
 Technically we do not need any custom elements to create this setup. We can use a `<js:Div>` component for the wrapper, and `<js:Ul>` and `<js:Li>` components for the rest. However, it is easier if we create at least one component to contain the ActionScript version of the JS code which does its thing. We can create the component either in ActionScript or MXML. The advantage of MXML is that we can declare both JS code and the CSS in the same file. If we would use an ActionScript version, the JavaScript (ActionScript) can be included, but the CSS must go elsewhere.
 
 The simplest component which can be used as a base for an MXML file is `<js:Group>`, so I am going to use that.
+
+# Step 3: Creating the Wrapper Component
+On the simplest level, adding a new MXML `<js:Group>` component looks like this:
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <js:Group xmlns:fx="http://ns.adobe.com/mxml/2009"
+     	     xmlns:js="library://ns.apache.org/flexjs/basic">
+        <fx:Style>
+        </fx:Style>
+        <fx:Script>
+            <![CDATA[
+            ]]>
+        </fx:Script>
+    </js:Group>
+
