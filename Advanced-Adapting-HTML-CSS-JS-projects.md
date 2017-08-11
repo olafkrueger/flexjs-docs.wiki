@@ -305,3 +305,5 @@ Using the component is very straight-forward. We just follow the markup pattern 
             </js:Li>
         </js:Ul>
     </palette:TabContainer>
+
+The actual content is declared elsewhere. I added ids to the `<ul>` for the tabs and content to make it possible to set the correct `classNames` programmatically in addition to the automatic changes done by jquery.
