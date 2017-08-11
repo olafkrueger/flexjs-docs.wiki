@@ -5,33 +5,6 @@ The origin MDL documentation is available at [https://getmdl.io/components/index
 
 In FlexJS the badge component is implemented as a bead which could be applied to some basic components.
 
-<table markdown="1">
-    <tr>
-        <th>Namespace</th>
-        <td>mdl</td>
-    </tr>
-    <tr>
-        <td>Class</td>
-        <td>Badge</td>
-    </tr>
-    <tr>
-        <th>Implemented as</th>
-        <td>Bead</td>
-    </tr>
-    <tr>
-        <td colspan="2">Properties</td>
-    </tr>
-    <tr><td>dataBadge</td><td>Assigns string value to badge</td></tr>
-    <tr><td>noBackground</td><td>Applies open-circle effect to badge</td></tr>
-    <tr><td>overlap</td><td>Make the badge overlap with its container</td></tr>
-    <tr>
-        <td colspan="2">Applicable Components</td>
-    </tr>
-    <tr>
-        <td colspan="2">js:Div, js:A, js:Span</td>
-    </tr>
-</table>
-
 Bead:  
 `<mdl:Badge/>`  
 
@@ -40,7 +13,7 @@ Bead:
   Assigns string value to badge  
   * `noBackground`  
   Applies open-circle effect to badge  
-  * `overlap`
+  * `overlap`  
   Make the badge overlap with its container  
 
 * Can used with:  
