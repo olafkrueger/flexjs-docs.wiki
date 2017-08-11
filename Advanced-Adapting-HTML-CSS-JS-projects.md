@@ -1,4 +1,4 @@
-The [origin version](https://docs.google.com/document/d/1pW599xo-Icys-xXEeNi6tbTcH-iMepbTR6WcviLy7i8/edit#heading=h.spr36tpnpjy1) of this document was written by Gale Harbs.
+The [origin version of this document](https://docs.google.com/document/d/1pW599xo-Icys-xXEeNi6tbTcH-iMepbTR6WcviLy7i8/edit#heading=h.spr36tpnpjy1) was written by Gale Harbs.
 Thanks for contributing this awesome stuff!
 
 # Introduction
