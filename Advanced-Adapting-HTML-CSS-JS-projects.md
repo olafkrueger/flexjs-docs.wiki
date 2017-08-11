@@ -13,7 +13,8 @@ Thanks for contributing this awesome stuff!
 
 # Introduction
 
-I needed a tabbed interface for an app and FlexJS does not yet have a built-in component which does this. I searched for some nicely formatted tabbed UIs and I found one I liked. If you open the project, you will see there’s a specific hierarchy of HTML, CSS and JS that’s all needed for it to work correctly. I thought this would be a great opportunity to explain how to incorporate something like this into a project.
+I needed a tabbed interface for an app and FlexJS does not yet have a built-in component which does this. I searched for some nicely formatted tabbed UIs and I found one I liked which was created by Lewi Hussey. Download it as [zip](http://freefrontend.com/assets/zip/css-tabs/adaptive-tabs.zip) or run the [origin live demo via CodePen](http://codepen.io/Lewitje/pen/doJRBX).    
+If you open the project, you will see there’s a specific hierarchy of HTML, CSS and JS that’s all needed for it to work correctly. I thought this would be a great opportunity to explain how to incorporate something like this into a project.
 
 # Step 1: Understanding the Structure
 I stripped the content down to its core. This left me with the following HTML structure:
