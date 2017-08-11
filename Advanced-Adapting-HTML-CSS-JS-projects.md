@@ -4,9 +4,9 @@ Thanks for contributing this awesome stuff!
 [Introduction](#introduction)  
 [Step 1: Understanding the Structure](#step-1-understanding-the-structure)  
 [Step 2: Deciding what components we need](#step-2-deciding-what-components-we-need)  
-[Step 3: Creating the Wrapper Component](#step-3-creating-the-Wrapper-component)  
+[Step 3: Creating the Wrapper Component](#step-3-creating-the-wrapper-component)  
 [Step 4: Adding Code](#step-4-adding-code)  
-[Step 5: Adding CSS](#atep-5-adding-css)  
+[Step 5: Adding CSS](#step-5-adding-css)  
 [Step 6: Using the Component](#step-6-using-the-component)  
 [Conclusion](#conclusion)  
 
