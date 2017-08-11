@@ -8,7 +8,7 @@ Thanks for contributing this awesome stuff!
 [Step 4: Adding Code](#Step 4: Adding Code)  
 [Step 5: Adding CSS](#Step 5: Adding CSS)  
 [Step 6: Using the Component](#Step 6: Using the Component)  
-[Conclusion](# Conclusion)  
+[Conclusion](#Conclusion)  
 
 # Introduction
 
