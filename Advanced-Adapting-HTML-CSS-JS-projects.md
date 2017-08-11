@@ -8,8 +8,6 @@ I needed a tabbed interface for an app and FlexJS does not yet have a built-in c
 # Step 1: Understanding the Structure
 I stripped the content down to its core. This left me with the following HTML structure:
 
-I stripped the content down to its core. This left me with the following HTML structure:
-
     <section class="wrapper">
         <ul class="tabs">
             <li class="active">Item 1</li>
