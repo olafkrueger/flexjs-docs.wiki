@@ -6,6 +6,8 @@
   * [Strands and beads](Strands-and-beads)
 
 # Getting started
+* [Requirements](Requirements)
+* [Installation](Installation)
 * [Hello World](Hello-world)
 * [MXML](Getting-started-mxml)
 * [Data binding](Getting-started-data-binding)
