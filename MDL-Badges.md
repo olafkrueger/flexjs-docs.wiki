@@ -31,18 +31,22 @@ In FlexJS the badge component is implemented as a bead which could be applied to
         <td colspan="2">js:Div, js:A, js:Span</td>
     </tr>
 </table>
+
 Bead:  
 `<mdl:Badge/>`  
 
-Properties:  
-`dataBadge`  Assigns string value to badge  
-`noBackground`  Applies open-circle effect to badge  
-`overlap Make` the badge overlap with its container  
+* Properties:  
+  * `dataBadge`  
+  Assigns string value to badge  
+  * `noBackground`  
+  Applies open-circle effect to badge  
+  * `overlap`
+  Make the badge overlap with its container  
 
-Can used with:  
-`<js:Div/>`  
-`<js:A/>`  
-`<js:Span/>`
+* Can used with:  
+  * `<js:Div/>`    
+  * `<js:A/>`  
+  * `<js:Span/>`
 
 ### Snippets
 
