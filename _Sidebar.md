@@ -14,6 +14,9 @@
 * [States](Getting-started-states)
 * [Remote services](Getting-started-remote-services)
 
+# Advanced topics
+* [Adapting HTML/CSS/JS projects](Advanced-Adapting-HTML-CSS-JS-projects)
+
 # Supported IDEs
 * [Visual Studio Code](Visual-Studio-Code)
 * [Moonshine](Moonshine)
