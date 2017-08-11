@@ -64,10 +64,11 @@ On the simplest level, adding a new MXML `<js:Group>` component looks like this:
     </js:Group>
 
 
-All CSS styling will go within the `<fx:Style>` section, and all code will go within the `<fx:Script>` section. The actual content does not need to be declared inside the component because this component will be used inside another MXML file which will declare the sub-content there. The only thing we might want to do would be to declare some class name so we could apply consistent styling to all tab wrappers in our app.  
-We do that like this:
+All CSS styling will go within the `<fx:Style>` section, and all code will go within the `<fx:Script>` section. The actual content does not need to be declared inside the component because this component will be used inside another MXML file which will declare the sub-content there. The only thing we might want to do would be to declare some class name so we could apply consistent styling to all tab wrappers in our app. We do that like this:
 
     <js:Group xmlns:fx="http://ns.adobe.com/mxml/2009"
             xmlns:js="library://ns.apache.org/flexjs/basic"
          typeNames="TabContainer">
+
+The reason I’m using `<typeNames>` rather than '<className>' is because '<className>' is added to the list of '<typeNames>' defined in the component. This allows me to set specific '<classNames>' to instances of the component and add class-based styling to instances while preserving the global styling.
 
