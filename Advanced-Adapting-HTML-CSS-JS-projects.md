@@ -197,81 +197,81 @@ That’s all we need to do to migrate the JS code for FlexJS.
 # Step 5: Adding CSS
 To add the CSS, it should be as simple as copying and paste the CSS into the style element:
 
-   <fx:Style>
-       @namespace "http://www.w3.org/1999/xhtml";
-       .tabs {
-           display: table;
-           table-layout: fixed;
-           width: 100%;
-           transform: translateY(5px);
-       }
-       .tabs > li {
-           transition-duration: .25s;
-           display: table-cell;
-           list-style: none;
-           text-align: center;
-           padding: 20px 20px 25px 20px;
-           position: relative;
-           overflow: hidden;
-           cursor: pointer;
-           color: white;
-       }
-       .tabs > li:before {
-           z-index: -1;
-           position: absolute;
-           content: "";
-           width: 100%;
-           height: 120%;
-           top: 0;
-           left: 0;
-           background-color: rgba(255, 255, 255, 0.3);
-           transform: translateY(100%);
-           transition-duration: .25s;
-           border-radius: 5px 5px 0 0;
-       }
-       .tabs > li:hover:before {
-           transform: translateY(70%);
-       }
-       .tabs > li.active {
-           color: #50555a;
-       }
-       .tabs > li.active:before {
-           transition-duration: .5s;
-           background-color: white;
-           transform: translateY(0);
-       }
+    <fx:Style>
+        @namespace "http://www.w3.org/1999/xhtml";
+        .tabs {
+            display: table;
+            table-layout: fixed;
+            width: 100%;
+            transform: translateY(5px);
+        }
+        .tabs > li {
+            transition-duration: .25s;
+            display: table-cell;
+            list-style: none;
+            text-align: center;
+            padding: 20px 20px 25px 20px;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            color: white;
+        }
+        .tabs > li:before {
+            z-index: -1;
+            position: absolute;
+            content: "";
+            width: 100%;
+            height: 120%;
+            top: 0;
+            left: 0;
+            background-color: rgba(255, 255, 255, 0.3);
+            transform: translateY(100%);
+            transition-duration: .25s;
+            border-radius: 5px 5px 0 0;
+        }
+        .tabs > li:hover:before {
+            transform: translateY(70%);
+        }
+        .tabs > li.active {
+            color: #50555a;
+        }
+        .tabs > li.active:before {
+            transition-duration: .5s;
+            background-color: white;
+            transform: translateY(0);
+        }
 
-       .tab__content {
-           background-color: white;
-           position: relative;
-           width: 100%;
-           border-radius: 5px;
-       }
-       .tab__content > li {
-           width: 100%;
-           position: absolute;
-           top: 0;
-           left: 0;
-           display: none;
-           list-style: none;
-       }
-       .tab__content > li .content__wrapper {
-           text-align: center;
-           border-radius: 5px;
-           width: 100%;
-           padding: 45px 40px 40px 40px;
-           background-color: white;
-       }
+        .tab__content {
+            background-color: white;
+            position: relative;
+            width: 100%;
+            border-radius: 5px;
+        }
+        .tab__content > li {
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: none;
+            list-style: none;
+        }
+        .tab__content > li .content__wrapper {
+            text-align: center;
+            border-radius: 5px;
+            width: 100%;
+            padding: 45px 40px 40px 40px;
+            background-color: white;
+        }
 
-       .content__wrapper h2 {
-           width: 100%;
-           text-align: center;
-           padding-bottom: 20px;
-           font-weight: 300;
-       }
-       .content__wrapper img {
-           width: 100%;
-           height: auto;
-           border-radius: 5px;
-       }
-   </fx:Style>
+        .content__wrapper h2 {
+            width: 100%;
+            text-align: center;
+            padding-bottom: 20px;
+            font-weight: 300;
+        }
+        .content__wrapper img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+    </fx:Style>
