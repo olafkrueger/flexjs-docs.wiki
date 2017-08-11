@@ -120,3 +120,55 @@ To convert this to ActionScript code, we could try and rewrite this to use actua
 FlexJS already has type definitions for jquery, so we can actually assign types to the jquery code and get code intelligence in an IDE (I am using [Visual Studio Code](https://github.com/ok-at-github/flexjs-docs/wiki/Visual-Studio-Code)).
 
 Additionally, there’s no reason to call `$(document).ready()` in FlexJS. I use `initComplete` instead and my component becomes:
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <js:Group xmlns:fx="http://ns.adobe.com/mxml/2009"
+            xmlns:js="library://ns.apache.org/flexjs/basic"
+            typeNames="TabContainer" initComplete="init()">
+    <fx:Style>
+    </fx:Style>
+        <fx:Script>
+            <![CDATA[
+                private function init():void{
+                // Variables
+                var clickedTab:jQuery = $(".tabs > .active");
+                var tabWrapper:jQuery = $(".tab__content");
+                var activeTab:jQuery = tabWrapper.find(".active");
+                var activeTabHeight:Number = activeTab.outerHeight();
+                // Show tab on page load
+                activeTab.show();
+                // Set height of wrapper on page load
+                tabWrapper.height(activeTabHeight);
+                $(".tabs > li").on("click", function():void {
+                    // Remove class from active tab
+                    $(".tabs > li").removeClass("active");
+                    // Add class active to clicked tab
+                    $(this).addClass("active");
+                    // Update clickedTab variable
+                    clickedTab = $(".tabs .active");
+                    // fade out active tab
+                    activeTab.fadeOut(250, function():void {
+                        // Remove active class all tabs
+                        $(".tab__content > li").removeClass("active");
+                        // Get index of clicked tab
+                        var clickedTabIndex:Number = clickedTab.index();
+                        // Add class active to corresponding tab
+                        $(".tab__content > li").eq(clickedTabIndex).addClass("active");
+                        // update new active tab
+                        activeTab = $(".tab__content > .active");
+                        // Update variable
+                        activeTabHeight = activeTab.outerHeight();
+                        // Animate height of wrapper to new tab height
+                        tabWrapper.stop().delay(50).animate({
+                            "height": activeTabHeight
+                        }, 500, function():void {
+                            // Fade in active tab
+                            activeTab.delay(50).fadeIn(250);
+                        });
+                    });
+                });
+            }
+            ]]>
+        </fx:Script>
+    </js:Group>
+
