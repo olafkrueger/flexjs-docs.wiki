@@ -1,10 +1,8 @@
 ### A badge is a small status descriptors for UI elements  
 
 The origin MDL documentation is available at [https://getmdl.io/components/index.html#badges-section](https://getmdl.io/components/index.html#badges-section)
-<br><br>
 
 In FlexJS the badge component is implemented as a bead which could be applied to some basic components.
-
 
 ***
 
