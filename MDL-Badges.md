@@ -44,5 +44,7 @@ A badge inside a link with no badge background color
         </js:beads>
     </js:A>
 
+...
+
 ### Examples
 To be continued...
