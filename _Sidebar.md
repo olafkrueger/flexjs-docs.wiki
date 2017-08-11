@@ -15,7 +15,7 @@
 * [Remote services](Getting-started-remote-services)
 
 # Advanced topics
-* [Adapting HTML/CSS/JS projects](Advanced-Adapting-HTML-CSS-JS-projects)
+* [Adapting HTML/CSS/JS project](Advanced-Adapting-HTML-CSS-JS-project)
 
 # Supported IDEs
 * [Visual Studio Code](Visual-Studio-Code)
