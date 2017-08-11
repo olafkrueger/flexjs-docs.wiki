@@ -1,4 +1,4 @@
-The [origin version of this document](https://docs.google.com/document/d/1pW599xo-Icys-xXEeNi6tbTcH-iMepbTR6WcviLy7i8/edit#heading=h.spr36tpnpjy1) was written by Gale Harbs.
+The [origin version of this document](https://docs.google.com/document/d/1pW599xo-Icys-xXEeNi6tbTcH-iMepbTR6WcviLy7i8/edit#heading=h.spr36tpnpjy1) was written by [Harbs](https://github.com/Harbs).
 Thanks for contributing this awesome stuff!
 
 [CodePen live demo of the origin JavaScript project](http://codepen.io/Lewitje/pen/doJRBX)
