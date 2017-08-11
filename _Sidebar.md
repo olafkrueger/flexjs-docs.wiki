@@ -66,4 +66,4 @@
 * [Introduction](Introduction-migration)
 * [Flex vs FlexJS](Flex-vs-FlexJS)
   * [Visibility of components](Flex-vs-FlexJS-visibility-of-components)
-  * [Missing features](Missing-features)
+* [Missing features](Missing-features)
