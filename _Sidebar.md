@@ -8,6 +8,7 @@
 # Getting started
 * [Requirements](Requirements)
 * [Installation](Installation)
+* [Application structure](Application-structure)
 * [Hello World](Hello-world)
 * [MXML](Getting-started-mxml)
 * [Data binding](Getting-started-data-binding)
