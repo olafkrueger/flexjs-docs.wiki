@@ -4,7 +4,17 @@ Moonshine is a free and open source middleweight IDE built with ActionScript 3 f
 
 **Moonshine Feature Additions**
 * Support Apache FlexJS and Apache Flex
-* Support Feathers
+* Support Feathers framework
 * Mobile application development support
 * Subversion support
+* Code Completion 
+
+**Links**
+Official website [Moonshine IDE](http://moonshine-ide.com/)
+[Twitter](https://twitter.com/MoonshineIDE)
+[LinkedIn Group](https://www.linkedin.com/groups/8464960)
+
+**Latest Version**
+MacOS X: [1.5.1](https://itunes.apple.com/us/app/moonshine/id1099109346)
+Windows: [1.5.1](http://moonshine-ide.com/downloads/releases/windows/Moonshine-1.5.1.exe)
 
