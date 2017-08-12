@@ -5,7 +5,7 @@
   * [The compiler](The-compiler)
   * [Strands and beads](Strands-and-beads)
 
-# [Getting Started](Getting Started)
+# Getting Started
 * [Requirements](Requirements)
 * [Installation](Installation)
 * [Application structure](Application-structure)
