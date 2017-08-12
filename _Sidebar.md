@@ -68,5 +68,6 @@
 # Migrate from Flex to FlexJS
 * [Introduction](Introduction-migration)
 * [Flex vs FlexJS](Flex-vs-FlexJS)
+  * [Application structure](Flex-vs-FlexJS-application-structure)
   * [Visibility of components](Flex-vs-FlexJS-visibility-of-components)
 * [Missing features](Missing-features)
