@@ -1,4 +1,4 @@
-# About FlexJS
+# [About FlexJS](//github.com/ok-at-github/flexjs-docs/wiki)
 * [Introduction](Introduction)
 * [Why FlexJS?](Why-FlexJS)
 * [How it works](How-it-works)
