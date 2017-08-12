@@ -13,6 +13,7 @@
 * [MXML](Getting-started-mxml)
 * [Data binding](Getting-started-data-binding)
 * [States](Getting-started-states)
+* [Effects](Getting-started-effects)
 * [Remote services](Getting-started-remote-services)
 
 # Advanced topics
