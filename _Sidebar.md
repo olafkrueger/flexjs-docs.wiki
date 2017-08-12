@@ -23,6 +23,7 @@
 * [Moonshine](Moonshine)
 * [Flash Builder](Flash-Builder)
 * [IntelliJ IDEA](IntelliJ-IDEA)
+* [FDT](FDT)
 
 # Beads
 * [Introduction](Introduction-beads)
