@@ -23,6 +23,7 @@ In FlexJS the Badge component is implemented as a bead which could be applied to
   * `<js:Div/>`    
   * `<js:A/>`  
   * `<js:Span/>`
+  * `<js:Group/>`
 
 ***
 
