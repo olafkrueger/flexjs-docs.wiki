@@ -21,7 +21,7 @@
 
 # Supported IDEs
 * [Visual Studio Code](Visual-Studio-Code)
-* [Moonshine](Moonshine)
+* [Moonshine IDE](Moonshine-IDE)
 * [Flash Builder](Flash-Builder)
 * [IntelliJ IDEA](IntelliJ-IDEA)
 * [FDT](FDT)
