@@ -1,0 +1,32 @@
+### Self-contained pieces of paper with data.
+
+The origin MDL documentation is available at [Cards](https://getmdl.io/components/index.html#cards-section)
+
+In FlexJS **Card** is a user interface element representing a virtual piece of paper that contains related data - that are all represents by separate components.
+
+* Card:  
+  * `<mdl:Card />`
+
+* Properties:  
+  * `shadow` (Number)  
+  Assigns variable shadow depths (2, 3, 4, 6, 8, or 16) to card
+
+* CardInner:
+  * Base class for all Card inner containers. 
+
+* Properties:  
+  * `border` (Boolean)  
+  Adds a border to the card section that it's applied to
+  * `expand` (Boolean)  
+  Makes the container grows to all available space.
+
+**Classes extended CardInner:**
+
+* CardTitle:  
+  * `<mdl:CardTitle />`
+
+* CardSupportingText:
+  * `<mdl:CardSupportingText />`
+
+
+
