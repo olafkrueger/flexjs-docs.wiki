@@ -2,7 +2,7 @@
 
 The origin MDL documentation is available at [Badges](https://getmdl.io/components/index.html#badges-section)
 
-In FlexJS the Badge component is implemented as a bead which could be applied to some basic components.
+In FlexJS the **Badge** component is implemented as a bead which could be applied to some basic components.
 
 ### Documentation
 
