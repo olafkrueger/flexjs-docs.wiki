@@ -32,3 +32,19 @@ In FlexJS **Button** component represents all types of buttons from original MDL
   Applies ripple click effect
   * `materialIcon` (IMaterialIcon)  
   A material icon to use with the button
+
+### Snippets
+
+Colored FAB button
+
+    <mdl:Button text="Colored FAB button" fab="true" colored="true"/>
+
+FAB button with ripple
+
+    <mdl:Button text="FAB button with ripple" fab="true" ripple="true"/>
+
+### Examples
+
+To be continued...
+
+Live Demo
