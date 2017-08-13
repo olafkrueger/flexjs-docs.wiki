@@ -17,7 +17,6 @@ In FlexJS the **Badge** component is implemented as a bead which could be applie
 
   * `noBackground` (Boolean)
 
-
   Applies open-circle effect to badge
   
   * `overlap` (Boolean)  
