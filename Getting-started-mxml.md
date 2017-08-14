@@ -2,7 +2,7 @@ MXML is an XML markup language that you use to lay out user interface components
 You also use MXML to declaratively define nonvisual aspects of an application. Like HTML, MXML provides tags that define user interfaces. 
 ...
 
-However, some code is more than thousands of words. To understand the beauty of FlexJS and MXML let's take a look at the MDL table component and compare how it could be build by using HTML and MXML.
+However, some code is more than thousands of words. To understand the beauty of FlexJS and MXML let's take a look at the MDL table component and let's compare how it could be build by using HTML and MXML.
 
 This is what we'd like to create  
 
