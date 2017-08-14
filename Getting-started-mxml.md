@@ -54,9 +54,10 @@ MXML
 				private function onInitComplete():void {
 					
 					data = new Array();
-					data.addItem({material:'Acrylic (Transparent)', quantity:'25', unitPrice:'$2.90'},
-								{material:'Plywood (Birch)', quantity:'50', unitPrice:'$1.25'},
-								{material:'Laminate (Gold on Blue)', quantity:'10', unitPrice:'$2.35'});
+					data.addItem(
+						{material:'Acrylic (Transparent)', quantity:'25', unitPrice:'$2.90'},
+						{material:'Plywood (Birch)', quantity:'50', unitPrice:'$1.25'},
+						{material:'Laminate (Gold on Blue)', quantity:'10', unitPrice:'$2.35'});
 				}
 			]]>
 		</fx:Script>
