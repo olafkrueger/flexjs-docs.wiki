@@ -9,7 +9,7 @@ This is what we'd like to create
 
 ![alt text](https://github.com/ok-at-github/flexjs-docs/blob/master/docs/assets/mdl_table.png "MDL Table")
 
-To achieve this by using HTML we have to declare each cell manually
+To achieve this by using HTML we have to declare each cell manually.
 
     <table class="mdl-data-table mdl-js-data-table mdl-data-table--selectable mdl-shadow--2dp">
         <thead>
@@ -38,7 +38,39 @@ To achieve this by using HTML we have to declare each cell manually
         </tbody>
     </table>
 
+MXML
 
+	<?xml version="1.0" encoding="utf-8"?>
+	<js:Group xmlns:fx="http://ns.adobe.com/mxml/2009"
+		xmlns:js="library://ns.apache.org/flexjs/basic"
+		xmlns:mdl="library://ns.apache.org/flexjs/mdl"
+		initComplete="onInitComplete()">
+
+		<fx:Script>
+			<![CDATA[
+
+				[Bindable] public var data:Array;
+				
+				private function onInitComplete():void {
+					
+					data = new Array();
+					data.addItem({material:'Acrylic (Transparent)', quantity:'25', unitPrice:'$2.90'},
+								{material:'Plywood (Birch)', quantity:'50', unitPrice:'$1.25'},
+								{material:'Laminate (Gold on Blue)', quantity:'10', unitPrice:'$2.35'});
+				}
+			]]>
+		</fx:Script>
+
+		<mdl:Table shadow="2" selectable="true">
+			<mdl:columns>
+				<mdl:TableColumn headerText="Username" />
+				<mdl:TableColumn headerText="First Name"/>
+				<mdl:TableColumn headerText="Last Name"/>
+				<mdl:TableColumn headerText="Email"/>
+			</mdl:columns>
+		</mdl:Table>
+
+	</js:Group>
 
 
   
