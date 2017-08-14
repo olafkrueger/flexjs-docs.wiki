@@ -5,6 +5,9 @@ MXML will seem very familiar if you have worked with HTML. However, MXML is more
 
 However, some code is more than thousands of words. Let's take a look at the MDL table component and compare the origin HTML with MXML.
 
+![alt text](https://github.com/ok-at-github/flexjs-docs/blob/master/docs/assets/mdl_table.png "MDL Table")
+
+
 
 
   
