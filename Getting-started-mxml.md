@@ -1,4 +1,5 @@
-MXML is an XML markup language that you use to lay out user interface components. You also use MXML to declaratively define nonvisual aspects of an application. Like HTML, MXML provides tags that define user interfaces.  
+MXML is an XML markup language that you use to lay out user interface components.  
+You also use MXML to declaratively define nonvisual aspects of an application. Like HTML, MXML provides tags that define user interfaces.  
 MXML will seem very familiar if you have worked with HTML. However, MXML is more structured than HTML, and it provides a much richer tag set.
 
 However, some code is more than thousands of words. Let's take a look at the MDL table component and compare the origin HTML with MXML.
