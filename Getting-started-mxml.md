@@ -8,7 +8,7 @@ This is what we'd like to create
 
 ![alt text](https://github.com/ok-at-github/flexjs-docs/blob/master/docs/assets/mdl_table.png "MDL Table")
 
-To achieve this by using HTML we have to declare each cell manually.
+# HTML
 
 	<html>
 	<head>
@@ -48,7 +48,9 @@ To achieve this by using HTML we have to declare each cell manually.
 	</body>
 	</html>
 
-MXML
+Notice that we have to declare each cell manually.
+
+# MXML
 
 	<?xml version="1.0" encoding="utf-8"?>
 	<js:Group xmlns:fx="http://ns.adobe.com/mxml/2009"
