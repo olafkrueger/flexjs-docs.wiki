@@ -1,5 +1,5 @@
 # About FlexJS
-* About FlexJS
+* Introduction
 
 # Getting Started
 * [Requirements](Requirements)
