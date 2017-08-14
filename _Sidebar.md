@@ -1,9 +1,5 @@
-# [About FlexJS](//github.com/ok-at-github/flexjs-docs/wiki)
-* [Introduction](Introduction)
-* [Why FlexJS?](Why-FlexJS)
-* [How it works](How-it-works)
-  * [The compiler](The-compiler)
-  * [Strands and beads](Strands-and-beads)
+# About FlexJS
+* About FlexJS
 
 # Getting Started
 * [Requirements](Requirements)
