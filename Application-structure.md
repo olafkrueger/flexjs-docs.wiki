@@ -1,4 +1,4 @@
-This is a minimalist application structure:
+This is a minimalist FlexJS application structure:
 
 
     <js:Application xmlns:fx="http://ns.adobe.com/mxml/2009"
