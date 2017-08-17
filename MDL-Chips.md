@@ -42,6 +42,6 @@ In FlexJS Chips are represented by classes **Chip** and **ButtonChip** and beads
 * DeletableLinkChip:
   * `<mdl:DeletableLinkChip />`
 
-  * Properties:  
-    * `href` (String)
-    Assigns link to **Chip**
+   * Properties:  
+     * `href` (String)  
+     Assigns link to **Chip**
