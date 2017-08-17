@@ -6,10 +6,9 @@ In FlexJS **Card** is a user interface element representing a virtual piece of p
 
 * Card:  
   * `<mdl:Card />`
-
-    * Properties:  
-      * `shadow` (Number)  
-      Assigns variable shadow depths (2, 3, 4, 6, 8, or 16) to card
+   * Properties:  
+     * `shadow` (Number)  
+     Assigns variable shadow depths (2, 3, 4, 6, 8, or 16) to card
 
 
 * CardTitleText:
