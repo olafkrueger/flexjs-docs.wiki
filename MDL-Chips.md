@@ -3,3 +3,20 @@
 The origin MDL documentation is available at [Chips](https://getmdl.io/components/index.html#chips-section)
 
 In FlexJS Chips are represented by classes **Chip** and **ButtonChip** and beads which can visually change those components.
+
+* Chip:  
+  * `<mdl:Chip />`
+
+   * Properties:  
+     * `text` (String)
+     Assigns text to **Chip**
+
+* ButtonChip:  
+  * `<mdl:ButtonChip />`
+
+   * Properties:  
+     * `text` (String)
+     Assigns text to **Chip**
+
+**Beads:**
+
