@@ -6,26 +6,26 @@ In FlexJS **Card** is a user interface element representing a virtual piece of p
 
 * Card:  
   * `<mdl:Card />`
+
    * Properties:  
      * `shadow` (Number)  
      Assigns variable shadow depths (2, 3, 4, 6, 8, or 16) to card
 
-
 * CardTitleText:
   * `<mdl:CardSupportingText />`
   
-    * Properties:  
-      * `text` (String)  
-      Assigns appropriate text characteristics to card title
+   * Properties:  
+     * `text` (String)  
+     Assigns appropriate text characteristics to card title
 
 * CardInner:
   * Base class for all Card inner containers. 
 
-    * Properties:  
-      * `border` (Boolean)  
-      Adds a border to the card section that it's applied to
-      * `expand` (Boolean)  
-      Makes the container grows to all available space.
+   * Properties:  
+     * `border` (Boolean)  
+     Adds a border to the card section that it's applied to
+     * `expand` (Boolean)  
+     Makes the container grows to all available space.
 
 
 **Classes extended CardInner:**
