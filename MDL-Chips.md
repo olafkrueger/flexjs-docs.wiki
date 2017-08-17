@@ -15,8 +15,8 @@ In FlexJS Chips are represented by classes **Chip** and **ButtonChip** and beads
   * `<mdl:ButtonChip />`
 
    * Properties:  
-     * `text` (String)
-     Assigns text to **Chip**
+     * `text` (String) 
+Assigns text to **Chip**
 
 **Beads:**
 
