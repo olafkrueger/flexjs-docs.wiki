@@ -54,7 +54,7 @@ In FlexJS **Card** is a user interface element representing a virtual piece of p
           <mdl:CardSupportingText>
             <mdl:beads>
               <js:InnerHTML>
-                <![CDATA[Lorem ipsum dolor sit <b>amet</b>, consectetur <i>adipiscing elit</i>.]]>
+                <![CDATA[Lorem ipsum dolor sit <b>amet</b>, consectetur.]]>
               </js:InnerHTML>
             </mdl:beads>
           </mdl:CardSupportingText>
