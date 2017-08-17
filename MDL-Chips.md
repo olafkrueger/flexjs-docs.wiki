@@ -36,8 +36,8 @@ In FlexJS Chips are represented by classes **Chip** and **ButtonChip** and beads
    * `<mdl:ContactImageChip />` 
 
    * Properties:  
-     * `source` (String)
-     Source of displayed image 
+     * `source` (String)  
+     Source of displayed image
 
 * DeletableLinkChip:
   * `<mdl:DeletableLinkChip />`
