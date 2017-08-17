@@ -5,21 +5,21 @@ The origin MDL documentation is available at [Cards](https://getmdl.io/component
 In FlexJS **Card** is a user interface element representing a virtual piece of paper that contains related data - that are all represents by separate components.
 
 * Card:  
-  * `<mdl:Card />`
+ * `<mdl:Card />`
 
    * Properties:  
      * `shadow` (Number)  
      Assigns variable shadow depths (2, 3, 4, 6, 8, or 16) to card
 
 * CardTitleText:
-  * `<mdl:CardSupportingText />`
+ * `<mdl:CardSupportingText />`
   
    * Properties:  
      * `text` (String)  
      Assigns appropriate text characteristics to card title
 
 * CardInner:
-  * Base class for all Card inner containers. 
+ * Base class for all Card inner containers. 
 
    * Properties:  
      * `border` (Boolean)  
@@ -31,19 +31,19 @@ In FlexJS **Card** is a user interface element representing a virtual piece of p
 **Classes extended CardInner:**
 
 * CardTitle:  
-  * `<mdl:CardTitle />`
+ * `<mdl:CardTitle />`
 
 * CardSupportingText:
-  * `<mdl:CardSupportingText />`
+ * `<mdl:CardSupportingText />`
 
 * CardActions:
-  * `<mdl:CardActions />`
+ * `<mdl:CardActions />`
 
 * CardMedia:
-  * `<mdl:CardMedia />`
+ * `<mdl:CardMedia />`
 
 * CardMenu:
-  * `<mdl:CardMenu />` 
+ * `<mdl:CardMenu />` 
 
 ### Snippets
 
