@@ -48,25 +48,25 @@ In FlexJS **Card** is a user interface element representing a virtual piece of p
 ### Snippets
 
     <mdl:Card id="mycard" shadow="2">
-                <mdl:CardTitle>
-                    <mdl:CardTitleText text="Welcome"/>
-                </mdl:CardTitle>
-                <mdl:CardSupportingText>
-                    <mdl:beads>
-                        <js:InnerHTML>
-                            <![CDATA[Lorem ipsum dolor sit <b>amet</b>, consectetur <i>adipiscing elit</i>. Mauris sagittis pellentesque lacus eleifend lacinia...]]>
-                        </js:InnerHTML>
-                    </mdl:beads>
-                </mdl:CardSupportingText>
-                <mdl:CardActions border="true">
-                    <mdl:Button text="Get Started" ripple="true" colored="true"/>
-                </mdl:CardActions>
-                <mdl:CardMenu>
-                    <mdl:Button icon="true" ripple="true">
-                        <mdl:materialIcon>
-                            <mdl:MaterialIcon text="{MaterialIconType.SHARE}"/>
-                        </mdl:materialIcon>
-                    </mdl:Button>
-                </mdl:CardMenu>
-            </mdl:Card>
+      <mdl:CardTitle>
+        <mdl:CardTitleText text="Welcome"/>
+          </mdl:CardTitle>
+          <mdl:CardSupportingText>
+            <mdl:beads>
+              <js:InnerHTML>
+                <![CDATA[Lorem ipsum dolor sit <b>amet</b>, consectetur <i>adipiscing elit</i>.]]>
+              </js:InnerHTML>
+            </mdl:beads>
+          </mdl:CardSupportingText>
+          <mdl:CardActions border="true">
+            <mdl:Button text="Get Started" ripple="true" colored="true"/>
+          </mdl:CardActions>
+          <mdl:CardMenu>
+            <mdl:Button icon="true" ripple="true">
+              <mdl:materialIcon>
+                <mdl:MaterialIcon text="{MaterialIconType.SHARE}"/>
+              </mdl:materialIcon>
+            </mdl:Button>
+          </mdl:CardMenu>
+      </mdl:Card>
 
