@@ -37,3 +37,9 @@ In FlexJS Chips are represented by classes **Chip** and **ButtonChip** and beads
    * `<mdl:DeletableChip />` 
    Defines an MDL chip with deletable contact icon
 
+* DeletableLinkChip:
+  * `<mdl:DeletableLinkChip />`
+
+  * Properties:  
+    * `href` (String)
+    Assigns link to **Chip**
