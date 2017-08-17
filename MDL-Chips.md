@@ -24,6 +24,14 @@ In FlexJS Chips are represented by classes **Chip** and **ButtonChip** and beads
    * `<mdl:ContactChip />` 
    Defines an MDL chip as a contact style chip
 
+   * Properties:  
+     * `contactText` (String) 
+     Assigns text to **ContactChip**
+
+* ContactImageChip:
+   * `<mdl:ContactImageChip />` 
+   Defines and 
+
 * DeletableChip:
    * `<mdl:DeletableChip />` 
    Defines an MDL chip with deletable contact icon
