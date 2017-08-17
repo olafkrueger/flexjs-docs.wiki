@@ -9,6 +9,7 @@ In FlexJS Chips are represented by classes **Chip** and **ButtonChip** and beads
 
    * Properties:  
      * `text` (String)  
+     Assigns text to **Chip** 
 
 * ButtonChip:  
   * `<mdl:ButtonChip />`
