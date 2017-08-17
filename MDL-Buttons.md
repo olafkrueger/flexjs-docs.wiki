@@ -9,15 +9,15 @@ In FlexJS **Button** component represents all types of buttons from original MDL
 ***
 
 * Button:  
-  * `<mdl:Button />`  
+ * `<mdl:Button />`  
 
-* Properties:  
-    * `fab` (Boolean)  
-    Applies fab (circular) display effect 
-    * `raised` (Boolean) 
-    Applies raised display effect
-    * `minifab` (Boolean)  
-    Applies mini-fab (small fab circular) display effect
+ * Properties:  
+     * `fab` (Boolean)  
+     Applies fab (circular) display effect 
+     * `raised` (Boolean) 
+     Applies raised display effect
+     * `minifab` (Boolean)  
+     Applies mini-fab (small fab circular) display effect
   * `minifab` (Boolean)  
   Applies mini-fab (small fab circular) display effect
   * `icon` (Boolean)  
