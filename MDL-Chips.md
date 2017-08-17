@@ -28,9 +28,10 @@ In FlexJS Chips are represented by classes **Chip** and **ButtonChip** and beads
      * `contactText` (String) 
      Assigns text to **ContactChip**
 
+
 * ContactImageChip:
    * `<mdl:ContactImageChip />` 
-   Defines and 
+
 
 * DeletableChip:
    * `<mdl:DeletableChip />` 
