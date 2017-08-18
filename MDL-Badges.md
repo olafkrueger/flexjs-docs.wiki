@@ -11,13 +11,14 @@ In FlexJS the **Badge** component is implemented as a bead which could be applie
 * Bead:  
   * `<mdl:Badge/>`  
 
-  * Properties:
-    * dataBadge (Number)
-      Assigns string value to badge
-    * noBackground (Boolean) 
-      Applies open-circle effect to badge
-    * overlap (Boolean)
-      Make the badge overlap with its container
+   * Properties:  
+     * `dataBadge` (Number)  
+     Assigns string value to badge
+     * `noBackground` (Number)  
+     Applies open-circle effect to badge
+     * `overlap` (Number)  
+     Make the badge overlap with its container
+
 ### Snippets
 
 A badge inside a link
