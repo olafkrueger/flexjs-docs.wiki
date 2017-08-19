@@ -21,8 +21,8 @@ Moonshine is a free and open source middleweight IDE built with ActionScript 3 f
 * Windows: [1.5.1](http://moonshine-ide.com/downloads/releases/windows/Moonshine-1.5.1.exe)
 
 **Requirements**
-* [Adobe AIR] (https://get.adobe.com/de/air/)
-* [Java runtime] (https://java.com/de/)
+* [Adobe AIR](https://get.adobe.com/de/air/)
+* [Java runtime](https://java.com/de/)
 
 **Using FlexJS with Moonshine IDE**
 
