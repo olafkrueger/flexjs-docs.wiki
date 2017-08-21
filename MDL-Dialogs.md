@@ -10,6 +10,7 @@ In FlexJS dialog is represented by class **Dialog** with additional helper class
    * Methods:  
      * `show` 
      Displays the dialog element.
+
      NOTE: It seems MDL does not support non modal dialogs, since there's no examples and dialogs are always added to "document.body"
      * `showModal` 
      Displays the dialog element and makes it the top-most modal dialog
