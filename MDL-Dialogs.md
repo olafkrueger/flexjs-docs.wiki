@@ -46,7 +46,7 @@ In FlexJS dialog is represented by class **Dialog** with additional helper class
             xmlns="http://www.w3.org/1999/xhtml">
       <mdl:DialogTitle text="Allow data collection?"/>
       <mdl:DialogContent>
-        <js:P text="This is an example of the Material Design Lite dialog component. Please use responsibly."/>
+        <js:P text="This is an example of the Material Design Lite dialog component."/>
       </mdl:DialogContent>
       <mdl:DialogActions>
         <mdl:Button text="Agree" raised="true"/>
