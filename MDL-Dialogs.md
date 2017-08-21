@@ -19,5 +19,10 @@ In FlexJS dialog is represented by class **Dialog** with additional helper class
 
 * DialogTitle:  
   * `<mdl:DialogTitle />`
+
+  Defines the title container in the dialog.
+* DialogTitle:  
+  * `<mdl:DialogTitle />`
+
   Defines the title container in the dialog.
 
