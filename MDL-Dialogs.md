@@ -18,9 +18,13 @@ In FlexJS dialog is represented by class **Dialog** with additional helper class
      Closes the dialog element
 
 * DialogTitle:  
-  * `<mdl:DialogTitle />`
+  * `<mdl:DialogTitle />`(Optional)
 
   Defines the title container in the dialog.
+   * Properties:  
+     * `text` (String)
+      Assigns appropriate text to dialog title
+
 * DialogTitle:  
   * `<mdl:DialogTitle />`
 
