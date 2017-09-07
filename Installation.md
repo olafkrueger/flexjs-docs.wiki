@@ -1,4 +1,4 @@
-# Apache Flex Installer
+# Using Apache Flex Installer
 
 Download the [Installer](http://flex.apache.org/installer.html).  
 Attention: Because of a known issue the Installer can only handle FP/AIR 23.0 as the latest FP/AIR releases on Windows. 
@@ -11,6 +11,7 @@ Right click on drop down list and choose "Show Dev builds", then choose "Apache 
 Nightly" as "Selected Flex version". Make sure to select Adobe FP/Air 23 on Windows.
 
 
-# NodeJS
+# Using NodeJS
+npm install flexjs -g
 
 
