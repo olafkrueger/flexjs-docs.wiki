@@ -30,22 +30,17 @@
 
 # Component sets
 * [Introduction](Component-Sets-Introduction)
-
 * [Common container components](Common-Container-components)
   * [Container](Container-container)
   * [Group](Container-group)
-
 * [Basic component set](Basic-component-set)
   * [Buttons](Basic-Buttons)
   * [Text Fields](Basic-Text-Fields)
-
 * [Express component set](Express-component-set)
-
 * [Flat component set](Flat-component-set)
   * [Toggles](Flat-Toggles)
   * [DropDownList](Flat-DropDownList)
   * [RadioButton](Flat-RadioButton)
-
 * [MDL component set  
 (Material Design Lite)](MDL-component-set)
   * [Badges](MDL-Badges)
