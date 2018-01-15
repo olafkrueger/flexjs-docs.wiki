@@ -14,10 +14,10 @@ This is a minimalist FlexJS application structure:
         
     </js:Application>
 
-A FlexJS application should have at east the following parts:  
+A FlexJS application should have at least the following parts:  
  
 The property `<js:valuesImpl>` which provides the mapping between objects and keys. FlexJS comes with a values mapper that uses CSS to associate classes with properties.  
 
-The `<js:initialView>` that is the first UI component that will be loaded and presented.  
+In `<js:initialView>` specify the first UI component that will be loaded and presented.  
 
 Your application will probably also have its own data model and even controller which you can also include.
