@@ -1,4 +1,4 @@
-# About FlexJS
+# About Royale
 * Introduction
 
 # Getting Started
@@ -60,9 +60,9 @@
   * [Text Fields](MDL-Text-Fields)
   * [Tooltips](MDL-Tooltips)
 
-# Migrate from Flex to FlexJS
+# Migrate from Flex to Royale
 * [Introduction](Introduction-migration)
-* [Flex vs FlexJS](Flex-vs-FlexJS)
+* [Flex vs Royale](Flex-vs-FlexJS)
   * [Application structure](Flex-vs-FlexJS-application-structure)
   * [Visibility of components](Flex-vs-FlexJS-visibility-of-components)
 * [Missing features](Missing-features)
