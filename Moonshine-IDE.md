@@ -3,8 +3,8 @@
 Moonshine is a free and open source middleweight IDE built with ActionScript 3 for AS3, Apache Flex® and Apache FlexJS® development with Cloud and Desktop support.
 
 **Moonshine Feature Additions**
-* Support Apache FlexJS and Apache Flex
-* Support Feathers framework
+* Supports Apache Royale and Apache Flex
+* Supports the Feathers framework
 * Mobile application development support
 * Subversion support
 * Code Completion 
@@ -24,6 +24,6 @@ Moonshine is a free and open source middleweight IDE built with ActionScript 3 f
 * [Adobe AIR](https://get.adobe.com/de/air/)
 * [Java runtime](https://java.com/de/)
 
-**Using FlexJS with Moonshine IDE**
+**Using Royale with Moonshine IDE**
 
-All required instruction how to use Moonshine IDE with FlexJS are available on [official website](http://moonshine-ide.com/).
+Instructions how to use the Moonshine IDE with FlexJS are available on [official website](http://moonshine-ide.com/). These instructions will soon be updated to refer to Apache Royale rather than FlexJS.
