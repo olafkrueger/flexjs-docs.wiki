@@ -14,6 +14,7 @@
 
 # Advanced topics
 * [Adapting HTML/CSS/JS project](Adapting-HTML-CSS-JS-project)
+* [Debugging your Royale project](Debugging-Royale-Project)
 
 # Supported IDEs
 * [Visual Studio Code](Visual-Studio-Code)
