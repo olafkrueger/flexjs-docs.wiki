@@ -62,7 +62,8 @@
 
 # Migrate from Flex to Royale
 * [Introduction](Introduction-migration)
-* [Flex vs Royale](Flex-vs-FlexJS)
-  * [Application structure](Flex-vs-FlexJS-application-structure)
-  * [Visibility of components](Flex-vs-FlexJS-visibility-of-components)
+* [Flex vs Royale](Flex-vs-Royale)
+  * [Application structure](Flex-vs-Royale-application-structure)
+  * [Visibility of components](Flex-vs-Royale-visibility-of-components)
+  * [Deploying Flex and Royale apps](Deploy-Flex-Royale-Apps)
 * [Missing features](Missing-features)
